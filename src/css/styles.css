@@ -103,9 +103,6 @@ span {
 }
 
 /* BARRA DE TELEMETRIA DAS SEÇÕES */
-
-
-/* SEÇÃO EXPANDIDA DE PONTA A PONTA */
 .secao-full {
     position: relative;
     width: 100%;
@@ -121,7 +118,6 @@ span {
     margin: 0 auto;
 }
 
-/* CAMADA DE FUNDO DOS ASTEROIDES */
 .projetos-bg-visual {
     position: absolute;
     inset: 0;
@@ -136,18 +132,14 @@ span {
     object-fit: cover;
     object-position: center;
 
-    /* Controla a opacidade do fundo */
     opacity: 0.22;
 
-    /* Remove o retângulo azul-escuro do SVG, mantendo os asteroides e brilhos */
     mix-blend-mode: screen;
 
-    /* Suaviza o topo e a base para não haver linha de corte entre as seções */
     -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
     mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
 }
 
-/* Garante leitura nítida dos cards quando os asteroides passarem por trás */
 #projetos .card-projeto {
     background: rgba(16, 20, 35, 0.85);
     backdrop-filter: blur(6px);
@@ -273,7 +265,6 @@ span {
     color: var(--ouro-solar);
 }
 
-/* HERO VISUAL (ARCO + BURACO NEGRO) */
 .hero-bg-visual {
     position: absolute;
     top: 50%;
@@ -290,13 +281,10 @@ span {
     height: auto;
     display: block;
 
-    /* Controla a transparência de fundo */
     opacity: 0.42;
 
-    /* Remove o fundo escuro retangular do SVG, mantendo só o brilho e os anéis */
     mix-blend-mode: screen;
 
-    /* Suaviza as extremidades para não haver corte reto na tela */
     -webkit-mask-image: radial-gradient(ellipse 62% 62% at 54% 50%, #000 40%, transparent 78%);
     mask-image: radial-gradient(ellipse 62% 62% at 54% 50%, #000 40%, transparent 78%);
 
@@ -776,7 +764,6 @@ span {
     }
 }
 
-/* CAMADA DE FUNDO DO SISTEMA SOLAR NA SEÇÃO STACK */
 .stack-bg-visual {
     position: absolute;
     inset: 0;
@@ -794,19 +781,14 @@ span {
     object-fit: cover;
     object-position: center;
 
-    /* Controla a transparência para manter o contraste das letras */
     opacity: 0.22;
 
-    /* Remove o fundo escuro do SVG, mantendo o Sol, órbitas e planetas */
     mix-blend-mode: screen;
 
-    /* Suaviza as bordas superior e inferior para não criar linha de corte */
     -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
     mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
 }
 
-/* SOL NO CANTO INFERIOR DIREITO DA SEÇÃO DE CONTATO */
-/* Expande a seção de contato até as bordas da tela */
 #contato.secao {
     position: relative;
     width: 100%;
@@ -814,7 +796,6 @@ span {
     overflow: hidden;
 }
 
-/* Posiciona o sol no canto inferior direito da janela */
 .contato-bg-visual {
     position: absolute;
     bottom: -14%;
@@ -830,7 +811,6 @@ span {
     height: auto;
     display: block;
 
-    /* Controla a transparência para integrar ao fundo estrelado */
     opacity: 0.22;
     filter: drop-shadow(0 0 45px rgba(250, 204, 21, 0.25));
 
