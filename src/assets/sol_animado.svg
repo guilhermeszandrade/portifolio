@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <title>Sol animado</title>
+  <desc>Ilustração vetorial de um sol dourado com brilho pulsante, raios giratórios e detalhes de superfície animados.</desc>
+  <defs>
+    <radialGradient id="sunGlow" cx="0" cy="0" r="1" gradientTransform="matrix(0 245 -245 0 300 300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD86B" stop-opacity=".52"/>
+      <stop offset=".55" stop-color="#FF9E32" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunBody" cx="0" cy="0" r="1" gradientTransform="matrix(-106 148 -148 -106 260 224)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6B0"/>
+      <stop offset=".28" stop-color="#FFD65C"/>
+      <stop offset=".66" stop-color="#FFAA32"/>
+      <stop offset="1" stop-color="#F47721"/>
+    </radialGradient>
+    <linearGradient id="rayGold" x1="300" y1="60" x2="300" y2="178" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1A1"/>
+      <stop offset=".55" stop-color="#FFC34E"/>
+      <stop offset="1" stop-color="#FF9A2E" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="raySoft" x1="300" y1="82" x2="300" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE58A" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#FF9A2E" stop-opacity=".12"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sunClip"><circle cx="300" cy="300" r="128"/></clipPath>
+    <g id="longRay">
+      <path d="M300 56 C286 91 287 126 300 169 C313 126 314 91 300 56Z" fill="url(#rayGold)"/>
+      <path d="M300 66 C296 102 297 131 300 151" stroke="#FFF6C4" stroke-opacity=".68" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="shortRay">
+      <path d="M300 83 C289 111 290 137 300 169 C310 137 311 111 300 83Z" fill="url(#raySoft)"/>
+    </g>
+  </defs>
+
+  <!-- Halo pulsante -->
+  <circle cx="300" cy="300" r="226" fill="url(#sunGlow)" opacity=".9">
+    <animate attributeName="r" values="218;234;218" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".68;1;.68" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="300" cy="300" r="154" fill="#FFB33D" opacity=".2" filter="url(#glow)">
+    <animate attributeName="r" values="148;164;148" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".14;.34;.14" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Raios longos: rotação lenta -->
+  <g>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay"/>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay" transform="rotate(45 300 300)"/>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay" transform="rotate(90 300 300)"/>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay" transform="rotate(135 300 300)"/>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay" transform="rotate(180 300 300)"/>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay" transform="rotate(225 300 300)"/>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay" transform="rotate(270 300 300)"/>
+    <use href="#longRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#longRay" transform="rotate(315 300 300)"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 300 300" to="360 300 300" dur="64s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Raios curtos alternados: rotação no sentido contrário -->
+  <g>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(22.5 300 300)"/>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(67.5 300 300)"/>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(112.5 300 300)"/>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(157.5 300 300)"/>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(202.5 300 300)"/>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(247.5 300 300)"/>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(292.5 300 300)"/>
+    <use href="#shortRay" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shortRay" transform="rotate(337.5 300 300)"/>
+    <animateTransform attributeName="transform" type="rotate" from="360 300 300" to="0 300 300" dur="52s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Corpo solar -->
+  <circle cx="300" cy="300" r="130" fill="#FFB431" opacity=".55" filter="url(#softGlow)"/>
+  <circle cx="300" cy="300" r="128" fill="url(#sunBody)" stroke="#FFE58A" stroke-width="3"/>
+  <g clip-path="url(#sunClip)">
+    <ellipse cx="252" cy="220" rx="80" ry="56" fill="#FFF8C2" opacity=".18"/>
+    <path d="M174 317 C218 282 246 291 275 310 C303 329 336 326 368 298 C397 273 423 286 442 305 L442 440 L174 440Z" fill="#E96C24" opacity=".11"/>
+    <path d="M176 354 C222 329 246 343 274 359 C308 379 347 365 376 344 C401 326 423 335 443 350" stroke="#FFE58A" stroke-opacity=".22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M194 259 C222 240 244 238 265 249" stroke="#FFF8C7" stroke-opacity=".42" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="238" cy="303" r="17" fill="#F78A26" opacity=".15"/>
+    <circle cx="351" cy="258" r="26" fill="#FFF1A0" opacity=".16"/>
+    <circle cx="328" cy="368" r="13" fill="#D95E1D" opacity=".12"/>
+    <path d="M208 385 Q245 365 271 380 T335 384 T405 369" stroke="#FFD45C" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="300" cy="300" r="128" fill="none" stroke="#FFF2A8" stroke-opacity=".45" stroke-width="5">
+      <animate attributeName="stroke-opacity" values=".25;.62;.25" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Pequenas chamas na borda -->
+  <g fill="#FFE58A" opacity=".75" filter="url(#softGlow)">
+    <circle cx="300" cy="170" r="4"><animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="428" cy="300" r="4"><animate attributeName="r" values="4;7;4" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="430" r="4"><animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="172" cy="300" r="4"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

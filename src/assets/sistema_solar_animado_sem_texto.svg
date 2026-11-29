@@ -1,0 +1,379 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1200" viewBox="0 0 1800 1200" role="img">
+  <defs>
+    <radialGradient id="spaceBg"><stop offset="0" stop-color="#101d3b"/><stop offset=".58" stop-color="#080f25"/><stop offset="1" stop-color="#030611"/></radialGradient>
+    <radialGradient id="sunCorona"><stop offset="0" stop-color="#ffb52e" stop-opacity=".38"/><stop offset=".55" stop-color="#ff8a1d" stop-opacity=".18"/><stop offset="1" stop-color="#ff6b19" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sunGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#fff6b2"/><stop offset=".58" stop-color="#ffb32f"/><stop offset="1" stop-color="#e94d16"/></radialGradient><radialGradient id="mercuryGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#e1e2e5"/><stop offset=".58" stop-color="#888e9b"/><stop offset="1" stop-color="#454b58"/></radialGradient><radialGradient id="venusGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#fff0c6"/><stop offset=".58" stop-color="#d9a96f"/><stop offset="1" stop-color="#986442"/></radialGradient><radialGradient id="earthGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#a8e6ff"/><stop offset=".58" stop-color="#287ecb"/><stop offset="1" stop-color="#102f79"/></radialGradient><radialGradient id="marsGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#ffc09a"/><stop offset=".58" stop-color="#c65b3e"/><stop offset="1" stop-color="#702b28"/></radialGradient><radialGradient id="jupiterGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#f8dfbd"/><stop offset=".58" stop-color="#c38d69"/><stop offset="1" stop-color="#765044"/></radialGradient><radialGradient id="saturnGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#fff0c1"/><stop offset=".58" stop-color="#cfb27c"/><stop offset="1" stop-color="#88714d"/></radialGradient><radialGradient id="uranusGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#e2ffff"/><stop offset=".58" stop-color="#7acbd5"/><stop offset="1" stop-color="#397d9b"/></radialGradient><radialGradient id="neptuneGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#b6d5ff"/><stop offset=".58" stop-color="#3568d5"/><stop offset="1" stop-color="#142d82"/></radialGradient><radialGradient id="plutoGrad" cx="32%" cy="27%" r="75%"><stop offset="0" stop-color="#eee1d0"/><stop offset=".58" stop-color="#a89c91"/><stop offset="1" stop-color="#57525a"/></radialGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="planetGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4"/></filter>
+    <style>
+      .orbit { fill: none; stroke: #8094c4; stroke-opacity: .24; stroke-width: 1.2; stroke-dasharray: 3 7; }
+      @media (prefers-reduced-motion: reduce) { .static-star { opacity: .8; } }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1200" fill="url(#spaceBg)"/>
+  <g><circle cx="1649.5" cy="1122.2" r="0.6" fill="#dce9ff" opacity="0.26"/><circle cx="559.1" cy="459.4" r="1.0" fill="#dce9ff" opacity="0.33"/><circle cx="356.7" cy="535.5" r="0.8" fill="#dce9ff" opacity="0.62"/><circle cx="1608.5" cy="141.3" r="1.2" fill="#dce9ff" opacity="0.50"/><circle cx="922.3" cy="872.6" r="1.0" fill="#dce9ff" opacity="0.71"/><circle cx="380.7" cy="59.1" r="1.0" fill="#dce9ff" opacity="0.64"/><circle cx="1113.4" cy="1147.9" r="1.0" fill="#dce9ff" opacity="0.59"/><circle cx="1535.3" cy="1145.4" r="1.0" fill="#dce9ff" opacity="0.65"/><circle cx="572.6" cy="117.8" r="1.2" fill="#dce9ff" opacity="0.36"/><circle cx="870.2" cy="939.3" r="0.8" fill="#dce9ff" opacity="0.36"/><circle cx="332.9" cy="394.5" r="1.5" fill="#dce9ff" opacity="0.37"/><circle cx="219.6" cy="132.8" r="0.6" fill="#dce9ff" opacity="0.59"/><circle cx="1676.3" cy="344.6" r="1.5" fill="#dce9ff" opacity="0.45"/><circle cx="670.1" cy="353.8" r="1.0" fill="#dce9ff" opacity="0.79"/><circle cx="820.1" cy="272.1" r="0.8" fill="#dce9ff" opacity="0.31"/><circle cx="1400.6" cy="841.1" r="1.2" fill="#dce9ff" opacity="0.39"/><circle cx="980.2" cy="1087.4" r="1.5" fill="#dce9ff" opacity="0.31"/><circle cx="693.7" cy="541.0" r="0.6" fill="#dce9ff" opacity="0.28"/><circle cx="752.2" cy="45.2" r="0.8" fill="#dce9ff" opacity="0.66"/><circle cx="1735.7" cy="955.0" r="0.6" fill="#dce9ff" opacity="0.57"/><circle cx="1761.2" cy="889.9" r="1.0" fill="#dce9ff" opacity="0.26"/><circle cx="1408.4" cy="589.1" r="0.6" fill="#dce9ff" opacity="0.30"/><circle cx="839.9" cy="246.9" r="1.2" fill="#dce9ff" opacity="0.82"/><circle cx="398.9" cy="138.5" r="1.5" fill="#dce9ff" opacity="0.64"/><circle cx="1236.2" cy="667.5" r="0.8" fill="#dce9ff" opacity="0.40"/><circle cx="762.0" cy="1066.6" r="1.2" fill="#dce9ff" opacity="0.71"/><circle cx="1176.2" cy="500.4" r="0.8" fill="#dce9ff" opacity="0.79"/><circle cx="1231.2" cy="498.3" r="0.8" fill="#dce9ff" opacity="0.58"/><circle cx="767.9" cy="365.9" r="1.5" fill="#dce9ff" opacity="0.62"/><circle cx="108.9" cy="349.6" r="0.6" fill="#dce9ff" opacity="0.63"/><circle cx="604.5" cy="669.1" r="1.2" fill="#dce9ff" opacity="0.40"/><circle cx="1696.5" cy="109.5" r="1.5" fill="#dce9ff" opacity="0.66"/><circle cx="218.5" cy="1050.4" r="1.2" fill="#dce9ff" opacity="0.73"/><circle cx="1761.4" cy="334.7" r="1.0" fill="#dce9ff" opacity="0.48"/><circle cx="1403.8" cy="183.1" r="1.2" fill="#dce9ff" opacity="0.37"/><circle cx="1219.5" cy="219.6" r="1.2" fill="#dce9ff" opacity="0.70"/><circle cx="1702.1" cy="506.8" r="1.0" fill="#dce9ff" opacity="0.54"/><circle cx="1233.4" cy="645.6" r="1.5" fill="#dce9ff" opacity="0.36"/><circle cx="957.2" cy="327.0" r="0.6" fill="#dce9ff" opacity="0.39"/><circle cx="127.7" cy="1054.0" r="1.2" fill="#dce9ff" opacity="0.72"/><circle cx="1205.8" cy="722.3" r="1.0" fill="#dce9ff" opacity="0.66"/><circle cx="736.6" cy="954.7" r="1.0" fill="#dce9ff" opacity="0.83"/><circle cx="620.0" cy="469.1" r="1.2" fill="#dce9ff" opacity="0.78"/><circle cx="1196.2" cy="897.9" r="1.0" fill="#dce9ff" opacity="0.57"/><circle cx="1237.0" cy="465.0" r="1.0" fill="#dce9ff" opacity="0.84"/><circle cx="276.0" cy="449.9" r="1.5" fill="#dce9ff" opacity="0.53"/><circle cx="231.3" cy="676.9" r="1.2" fill="#dce9ff" opacity="0.25"/><circle cx="83.3" cy="929.2" r="0.6" fill="#dce9ff" opacity="0.40"/><circle cx="1751.3" cy="756.2" r="0.6" fill="#dce9ff" opacity="0.49"/><circle cx="158.5" cy="251.3" r="1.5" fill="#dce9ff" opacity="0.34"/><circle cx="1495.2" cy="123.2" r="1.5" fill="#dce9ff" opacity="0.49"/><circle cx="1216.5" cy="359.1" r="0.6" fill="#dce9ff" opacity="0.62"/><circle cx="1246.5" cy="722.2" r="0.6" fill="#dce9ff" opacity="0.84"/><circle cx="1626.4" cy="230.5" r="0.6" fill="#dce9ff" opacity="0.33"/><circle cx="1222.8" cy="1103.1" r="1.0" fill="#dce9ff" opacity="0.53"/><circle cx="1268.8" cy="681.2" r="0.6" fill="#dce9ff" opacity="0.74"/><circle cx="1081.5" cy="706.4" r="1.0" fill="#dce9ff" opacity="0.27"/><circle cx="636.3" cy="204.3" r="0.8" fill="#dce9ff" opacity="0.37"/><circle cx="770.5" cy="386.7" r="1.5" fill="#dce9ff" opacity="0.38"/><circle cx="1053.4" cy="1110.7" r="1.0" fill="#dce9ff" opacity="0.57"/><circle cx="405.1" cy="670.9" r="1.0" fill="#dce9ff" opacity="0.52"/><circle cx="1181.7" cy="1130.4" r="0.8" fill="#dce9ff" opacity="0.46"/><circle cx="1750.2" cy="379.3" r="0.6" fill="#dce9ff" opacity="0.54"/><circle cx="635.9" cy="262.8" r="1.5" fill="#dce9ff" opacity="0.35"/><circle cx="575.2" cy="510.0" r="0.6" fill="#dce9ff" opacity="0.44"/><circle cx="771.9" cy="975.9" r="1.5" fill="#dce9ff" opacity="0.81"/><circle cx="664.6" cy="1129.8" r="0.6" fill="#dce9ff" opacity="0.65"/><circle cx="803.8" cy="219.5" r="1.0" fill="#dce9ff" opacity="0.60"/><circle cx="1724.7" cy="642.4" r="1.5" fill="#dce9ff" opacity="0.63"/><circle cx="1453.5" cy="229.5" r="1.2" fill="#dce9ff" opacity="0.84"/><circle cx="1183.9" cy="518.8" r="0.6" fill="#dce9ff" opacity="0.52"/><circle cx="23.6" cy="759.6" r="1.0" fill="#dce9ff" opacity="0.28"/><circle cx="78.2" cy="472.6" r="1.0" fill="#dce9ff" opacity="0.68"/><circle cx="271.3" cy="1163.3" r="1.5" fill="#dce9ff" opacity="0.74"/><circle cx="836.8" cy="892.1" r="0.6" fill="#dce9ff" opacity="0.50"/><circle cx="1229.0" cy="1157.6" r="1.0" fill="#dce9ff" opacity="0.32"/><circle cx="49.3" cy="623.5" r="0.8" fill="#dce9ff" opacity="0.57"/><circle cx="366.1" cy="422.1" r="1.0" fill="#dce9ff" opacity="0.41"/><circle cx="519.6" cy="592.2" r="1.5" fill="#dce9ff" opacity="0.81"/><circle cx="973.9" cy="411.6" r="0.6" fill="#dce9ff" opacity="0.38"/><circle cx="1197.7" cy="934.7" r="1.5" fill="#dce9ff" opacity="0.34"/><circle cx="1233.8" cy="1120.6" r="0.6" fill="#dce9ff" opacity="0.67"/><circle cx="565.7" cy="309.7" r="1.5" fill="#dce9ff" opacity="0.30"/><circle cx="161.4" cy="943.8" r="1.2" fill="#dce9ff" opacity="0.82"/><circle cx="1132.7" cy="613.6" r="1.0" fill="#dce9ff" opacity="0.58"/><circle cx="762.1" cy="757.3" r="0.6" fill="#dce9ff" opacity="0.78"/><circle cx="366.3" cy="873.5" r="0.6" fill="#dce9ff" opacity="0.64"/><circle cx="250.3" cy="990.4" r="1.2" fill="#dce9ff" opacity="0.29"/><circle cx="1187.0" cy="183.6" r="0.6" fill="#dce9ff" opacity="0.61"/><circle cx="699.2" cy="71.1" r="1.5" fill="#dce9ff" opacity="0.50"/><circle cx="98.8" cy="38.8" r="0.8" fill="#dce9ff" opacity="0.73"/><circle cx="642.2" cy="697.5" r="1.5" fill="#dce9ff" opacity="0.58"/><circle cx="1739.2" cy="27.8" r="1.2" fill="#dce9ff" opacity="0.30"/><circle cx="593.4" cy="798.5" r="1.5" fill="#dce9ff" opacity="0.27"/><circle cx="311.6" cy="375.5" r="0.6" fill="#dce9ff" opacity="0.34"/><circle cx="264.7" cy="696.9" r="0.6" fill="#dce9ff" opacity="0.62"/><circle cx="772.9" cy="608.0" r="0.8" fill="#dce9ff" opacity="0.56"/><circle cx="964.8" cy="708.6" r="0.8" fill="#dce9ff" opacity="0.75"/><circle cx="487.6" cy="716.6" r="1.5" fill="#dce9ff" opacity="0.68"/><circle cx="1697.0" cy="1083.3" r="0.8" fill="#dce9ff" opacity="0.32"/><circle cx="777.0" cy="92.7" r="1.5" fill="#dce9ff" opacity="0.48"/><circle cx="608.0" cy="963.5" r="0.8" fill="#dce9ff" opacity="0.34"/><circle cx="1130.9" cy="512.9" r="0.8" fill="#dce9ff" opacity="0.35"/><circle cx="988.5" cy="305.8" r="0.6" fill="#dce9ff" opacity="0.59"/><circle cx="1734.7" cy="130.0" r="0.8" fill="#dce9ff" opacity="0.69"/><circle cx="287.2" cy="671.8" r="0.6" fill="#dce9ff" opacity="0.71"/><circle cx="806.0" cy="80.0" r="1.0" fill="#dce9ff" opacity="0.46"/><circle cx="381.6" cy="839.6" r="1.0" fill="#dce9ff" opacity="0.43"/><circle cx="1432.3" cy="1077.9" r="0.6" fill="#dce9ff" opacity="0.49"/><circle cx="1193.6" cy="456.0" r="0.6" fill="#dce9ff" opacity="0.35"/><circle cx="1570.4" cy="1117.3" r="0.6" fill="#dce9ff" opacity="0.27"/><circle cx="1653.1" cy="400.5" r="0.8" fill="#dce9ff" opacity="0.31"/><circle cx="1310.8" cy="916.2" r="1.0" fill="#dce9ff" opacity="0.82"/><circle cx="1135.7" cy="1094.7" r="0.8" fill="#dce9ff" opacity="0.50"/><circle cx="243.1" cy="337.6" r="1.5" fill="#dce9ff" opacity="0.82"/><circle cx="1139.8" cy="741.2" r="1.5" fill="#dce9ff" opacity="0.63"/><circle cx="921.0" cy="803.8" r="0.8" fill="#dce9ff" opacity="0.61"/><circle cx="727.9" cy="412.6" r="0.8" fill="#dce9ff" opacity="0.74"/><circle cx="1590.9" cy="933.8" r="1.5" fill="#dce9ff" opacity="0.30"/><circle cx="874.4" cy="426.4" r="0.6" fill="#dce9ff" opacity="0.72"/><circle cx="1191.2" cy="1003.9" r="1.0" fill="#dce9ff" opacity="0.36"/><circle cx="51.6" cy="729.0" r="1.0" fill="#dce9ff" opacity="0.50"/><circle cx="1581.1" cy="304.0" r="0.6" fill="#dce9ff" opacity="0.74"/><circle cx="941.7" cy="321.5" r="0.8" fill="#dce9ff" opacity="0.83"/><circle cx="1230.3" cy="1160.3" r="0.8" fill="#dce9ff" opacity="0.55"/><circle cx="584.9" cy="916.0" r="1.2" fill="#dce9ff" opacity="0.45"/><circle cx="976.4" cy="702.5" r="0.6" fill="#dce9ff" opacity="0.70"/><circle cx="1602.5" cy="706.2" r="0.6" fill="#dce9ff" opacity="0.29"/><circle cx="242.8" cy="232.2" r="1.2" fill="#dce9ff" opacity="0.42"/><circle cx="239.8" cy="214.8" r="1.0" fill="#dce9ff" opacity="0.45"/><circle cx="1025.5" cy="888.2" r="1.2" fill="#dce9ff" opacity="0.80"/><circle cx="1780.5" cy="257.2" r="1.5" fill="#dce9ff" opacity="0.71"/><circle cx="1607.7" cy="886.7" r="1.0" fill="#dce9ff" opacity="0.84"/><circle cx="83.1" cy="779.9" r="0.8" fill="#dce9ff" opacity="0.69"/><circle cx="1505.2" cy="977.8" r="1.5" fill="#dce9ff" opacity="0.49"/><circle cx="1168.7" cy="164.9" r="0.6" fill="#dce9ff" opacity="0.69"/><circle cx="1629.4" cy="1005.5" r="1.2" fill="#dce9ff" opacity="0.72"/><circle cx="976.2" cy="181.9" r="0.8" fill="#dce9ff" opacity="0.67"/><circle cx="512.9" cy="947.6" r="0.8" fill="#dce9ff" opacity="0.32"/><circle cx="1764.2" cy="701.5" r="0.6" fill="#dce9ff" opacity="0.73"/><circle cx="469.4" cy="626.1" r="0.8" fill="#dce9ff" opacity="0.76"/><circle cx="1767.0" cy="508.3" r="0.8" fill="#dce9ff" opacity="0.32"/><circle cx="380.6" cy="468.5" r="0.6" fill="#dce9ff" opacity="0.77"/><circle cx="230.9" cy="874.9" r="1.0" fill="#dce9ff" opacity="0.36"/><circle cx="1485.2" cy="280.0" r="0.8" fill="#dce9ff" opacity="0.25"/><circle cx="1225.0" cy="616.5" r="1.2" fill="#dce9ff" opacity="0.30"/><circle cx="329.8" cy="242.0" r="0.6" fill="#dce9ff" opacity="0.73"/><circle cx="1605.0" cy="100.9" r="0.6" fill="#dce9ff" opacity="0.25"/><circle cx="673.2" cy="876.7" r="0.6" fill="#dce9ff" opacity="0.56"/><circle cx="1251.9" cy="688.8" r="0.6" fill="#dce9ff" opacity="0.78"/><circle cx="413.3" cy="88.6" r="0.8" fill="#dce9ff" opacity="0.25"/><circle cx="124.6" cy="144.2" r="0.8" fill="#dce9ff" opacity="0.82"/><circle cx="1516.7" cy="826.5" r="1.2" fill="#dce9ff" opacity="0.57"/><circle cx="893.9" cy="609.6" r="0.6" fill="#dce9ff" opacity="0.77"/><circle cx="995.0" cy="217.1" r="1.0" fill="#dce9ff" opacity="0.55"/><circle cx="1120.3" cy="1006.8" r="0.6" fill="#dce9ff" opacity="0.59"/><circle cx="444.6" cy="726.1" r="0.6" fill="#dce9ff" opacity="0.45"/><circle cx="1658.0" cy="624.5" r="1.5" fill="#dce9ff" opacity="0.76"/><circle cx="1463.4" cy="585.1" r="0.6" fill="#dce9ff" opacity="0.37"/><circle cx="523.2" cy="1094.4" r="1.0" fill="#dce9ff" opacity="0.63"/><circle cx="1188.7" cy="889.2" r="1.0" fill="#dce9ff" opacity="0.72"/><circle cx="413.4" cy="298.2" r="0.6" fill="#dce9ff" opacity="0.28"/><circle cx="1552.3" cy="479.8" r="1.5" fill="#dce9ff" opacity="0.48"/><circle cx="735.9" cy="1103.7" r="1.5" fill="#dce9ff" opacity="0.31"/><circle cx="921.4" cy="278.9" r="1.2" fill="#dce9ff" opacity="0.67"/><circle cx="973.7" cy="540.3" r="0.6" fill="#dce9ff" opacity="0.54"/><circle cx="151.9" cy="975.7" r="1.5" fill="#dce9ff" opacity="0.73"/><circle cx="1608.4" cy="55.4" r="0.8" fill="#dce9ff" opacity="0.57"/><circle cx="695.5" cy="839.7" r="1.5" fill="#dce9ff" opacity="0.41"/><circle cx="309.2" cy="414.3" r="0.8" fill="#dce9ff" opacity="0.72"/><circle cx="294.5" cy="1067.7" r="1.2" fill="#dce9ff" opacity="0.35"/><circle cx="1301.5" cy="46.5" r="0.8" fill="#dce9ff" opacity="0.79"/><circle cx="773.3" cy="682.4" r="1.0" fill="#dce9ff" opacity="0.34"/><circle cx="1654.2" cy="52.8" r="1.5" fill="#dce9ff" opacity="0.61"/><circle cx="869.0" cy="281.3" r="1.5" fill="#dce9ff" opacity="0.74"/><circle cx="812.1" cy="648.7" r="0.6" fill="#dce9ff" opacity="0.31"/><circle cx="632.1" cy="944.0" r="1.5" fill="#dce9ff" opacity="0.79"/><circle cx="616.4" cy="898.4" r="1.0" fill="#dce9ff" opacity="0.83"/><circle cx="1218.5" cy="401.6" r="0.8" fill="#dce9ff" opacity="0.26"/><circle cx="1019.1" cy="551.2" r="1.5" fill="#dce9ff" opacity="0.40"/><circle cx="179.0" cy="716.6" r="0.6" fill="#dce9ff" opacity="0.72"/><circle cx="676.6" cy="278.3" r="1.5" fill="#dce9ff" opacity="0.31"/><circle cx="692.6" cy="146.3" r="0.8" fill="#dce9ff" opacity="0.44"/><circle cx="1237.1" cy="307.5" r="1.0" fill="#dce9ff" opacity="0.33"/><circle cx="453.8" cy="555.4" r="1.0" fill="#dce9ff" opacity="0.70"/><circle cx="205.8" cy="844.6" r="0.8" fill="#dce9ff" opacity="0.36"/><circle cx="1285.9" cy="520.8" r="1.5" fill="#dce9ff" opacity="0.41"/><circle cx="360.2" cy="1030.4" r="1.5" fill="#dce9ff" opacity="0.68"/><circle cx="1118.0" cy="477.0" r="1.2" fill="#dce9ff" opacity="0.43"/><circle cx="1547.7" cy="474.7" r="1.2" fill="#dce9ff" opacity="0.32"/><circle cx="1234.8" cy="124.9" r="0.6" fill="#dce9ff" opacity="0.25"/><circle cx="1535.1" cy="232.3" r="1.2" fill="#dce9ff" opacity="0.33"/><circle cx="870.4" cy="416.3" r="1.0" fill="#dce9ff" opacity="0.80"/><circle cx="1022.1" cy="961.9" r="1.0" fill="#dce9ff" opacity="0.71"/><circle cx="469.4" cy="426.6" r="0.8" fill="#dce9ff" opacity="0.67"/><circle cx="283.2" cy="508.5" r="1.0" fill="#dce9ff" opacity="0.48"/><circle cx="251.4" cy="838.3" r="1.2" fill="#dce9ff" opacity="0.33"/><circle cx="642.1" cy="39.8" r="1.2" fill="#dce9ff" opacity="0.63"/><circle cx="155.8" cy="1124.0" r="0.8" fill="#dce9ff" opacity="0.67"/><circle cx="56.8" cy="335.9" r="0.8" fill="#dce9ff" opacity="0.59"/><circle cx="279.9" cy="708.0" r="1.0" fill="#dce9ff" opacity="0.47"/><circle cx="1337.9" cy="290.7" r="1.0" fill="#dce9ff" opacity="0.76"/><circle cx="893.8" cy="963.4" r="1.2" fill="#dce9ff" opacity="0.54"/><circle cx="1317.5" cy="1028.1" r="1.2" fill="#dce9ff" opacity="0.47"/><circle cx="1724.3" cy="111.2" r="1.2" fill="#dce9ff" opacity="0.66"/><circle cx="271.2" cy="103.7" r="1.5" fill="#dce9ff" opacity="0.75"/><circle cx="1354.9" cy="860.0" r="1.0" fill="#dce9ff" opacity="0.82"/><circle cx="1266.0" cy="37.5" r="1.5" fill="#dce9ff" opacity="0.32"/><circle cx="1114.3" cy="1093.0" r="1.5" fill="#dce9ff" opacity="0.46"/><circle cx="845.3" cy="636.9" r="1.0" fill="#dce9ff" opacity="0.33"/><circle cx="408.5" cy="823.3" r="1.5" fill="#dce9ff" opacity="0.26"/><circle cx="563.4" cy="28.8" r="1.5" fill="#dce9ff" opacity="0.38"/><circle cx="45.9" cy="157.8" r="1.5" fill="#dce9ff" opacity="0.73"/><circle cx="1210.7" cy="639.0" r="0.8" fill="#dce9ff" opacity="0.55"/><circle cx="726.7" cy="515.1" r="1.2" fill="#dce9ff" opacity="0.75"/><circle cx="617.4" cy="698.7" r="0.6" fill="#dce9ff" opacity="0.57"/><circle cx="232.9" cy="610.3" r="0.8" fill="#dce9ff" opacity="0.37"/><circle cx="429.1" cy="538.4" r="1.0" fill="#dce9ff" opacity="0.55"/><circle cx="486.5" cy="1166.7" r="0.6" fill="#dce9ff" opacity="0.31"/><circle cx="1470.9" cy="323.7" r="1.2" fill="#dce9ff" opacity="0.63"/><circle cx="661.7" cy="1150.3" r="0.8" fill="#dce9ff" opacity="0.75"/><circle cx="1503.7" cy="63.2" r="0.8" fill="#dce9ff" opacity="0.70"/><circle cx="987.5" cy="540.3" r="0.6" fill="#dce9ff" opacity="0.26"/><circle cx="1779.4" cy="523.4" r="0.6" fill="#dce9ff" opacity="0.75"/><circle cx="962.6" cy="552.8" r="0.8" fill="#dce9ff" opacity="0.59"/><circle cx="1138.9" cy="845.6" r="1.2" fill="#dce9ff" opacity="0.30"/><circle cx="45.9" cy="363.8" r="0.6" fill="#dce9ff" opacity="0.55"/><circle cx="646.3" cy="1162.7" r="1.2" fill="#dce9ff" opacity="0.25"/><circle cx="1054.4" cy="1060.8" r="1.0" fill="#dce9ff" opacity="0.29"/><circle cx="1309.7" cy="91.7" r="0.8" fill="#dce9ff" opacity="0.39"/></g>
+  <g opacity=".2" fill="none" stroke="#3e5b9a" stroke-width="1">
+    <circle cx="900" cy="600" r="570" stroke-dasharray="1 15"/>
+    <circle cx="900" cy="600" r="590" stroke-dasharray="1 22"/>
+  </g>
+
+  <!-- Orbit guides -->
+  <circle class="orbit" cx="900" cy="600" r="105"/><circle class="orbit" cx="900" cy="600" r="150"/><circle class="orbit" cx="900" cy="600" r="198"/><circle class="orbit" cx="900" cy="600" r="246"/><circle class="orbit" cx="900" cy="600" r="325"/><circle class="orbit" cx="900" cy="600" r="405"/><circle class="orbit" cx="900" cy="600" r="475"/><circle class="orbit" cx="900" cy="600" r="525"/><circle class="orbit" cx="900" cy="600" r="555"/>
+
+  <!-- Asteroid belt between Mars and Jupiter -->
+  <g transform="translate(900 600)">
+    <g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="66.3s" repeatCount="indefinite"/>
+      <ellipse cx="-150.36" cy="-234.66" rx="1.70" ry="1.12" transform="rotate(237.4 -150.36 -234.66)" fill="#c4b39d" opacity="0.64"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="79.9s" repeatCount="indefinite"/>
+      <ellipse cx="-91.71" cy="-260.54" rx="1.31" ry="0.86" transform="rotate(250.6 -91.71 -260.54)" fill="#a9a8a6" opacity="0.79"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="76.9s" repeatCount="indefinite"/>
+      <ellipse cx="-140.55" cy="250.15" rx="1.86" ry="1.23" transform="rotate(119.3 -140.55 250.15)" fill="#c4b39d" opacity="0.61"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="78.1s" repeatCount="indefinite"/>
+      <ellipse cx="208.42" cy="-167.86" rx="2.82" ry="1.86" transform="rotate(321.2 208.42 -167.86)" fill="#c4b39d" opacity="0.77"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="56.6s" repeatCount="indefinite"/>
+      <ellipse cx="-243.19" cy="-121.70" rx="2.72" ry="1.79" transform="rotate(206.6 -243.19 -121.70)" fill="#a9a8a6" opacity="0.79"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="65.3s" repeatCount="indefinite"/>
+      <ellipse cx="-237.06" cy="157.28" rx="1.68" ry="1.11" transform="rotate(146.4 -237.06 157.28)" fill="#c4b39d" opacity="0.74"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="62.0s" repeatCount="indefinite"/>
+      <ellipse cx="18.53" cy="-272.98" rx="1.84" ry="1.22" transform="rotate(273.9 18.53 -272.98)" fill="#777d89" opacity="0.59"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="78.1s" repeatCount="indefinite"/>
+      <ellipse cx="56.38" cy="277.77" rx="2.84" ry="1.87" transform="rotate(78.5 56.38 277.77)" fill="#777d89" opacity="0.68"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="74.7s" repeatCount="indefinite"/>
+      <ellipse cx="138.65" cy="248.09" rx="2.40" ry="1.58" transform="rotate(60.8 138.65 248.09)" fill="#a9a8a6" opacity="0.54"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="75.8s" repeatCount="indefinite"/>
+      <ellipse cx="204.84" cy="-171.86" rx="3.05" ry="2.02" transform="rotate(320.0 204.84 -171.86)" fill="#8f735d" opacity="0.83"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="67.9s" repeatCount="indefinite"/>
+      <ellipse cx="-190.96" cy="204.12" rx="2.14" ry="1.41" transform="rotate(133.1 -190.96 204.12)" fill="#8f735d" opacity="0.68"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="81.1s" repeatCount="indefinite"/>
+      <ellipse cx="-124.92" cy="243.82" rx="1.99" ry="1.32" transform="rotate(117.1 -124.92 243.82)" fill="#c4b39d" opacity="0.83"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="72.6s" repeatCount="indefinite"/>
+      <ellipse cx="-170.49" cy="215.13" rx="3.17" ry="2.09" transform="rotate(128.4 -170.49 215.13)" fill="#777d89" opacity="0.84"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="58.9s" repeatCount="indefinite"/>
+      <ellipse cx="2.72" cy="-276.04" rx="2.66" ry="1.76" transform="rotate(270.6 2.72 -276.04)" fill="#c4b39d" opacity="0.72"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="54.1s" repeatCount="indefinite"/>
+      <ellipse cx="-266.63" cy="-88.17" rx="2.70" ry="1.78" transform="rotate(198.3 -266.63 -88.17)" fill="#c4b39d" opacity="0.67"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="76.7s" repeatCount="indefinite"/>
+      <ellipse cx="160.00" cy="221.60" rx="3.18" ry="2.10" transform="rotate(54.2 160.00 221.60)" fill="#8f735d" opacity="0.64"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="81.2s" repeatCount="indefinite"/>
+      <ellipse cx="-26.54" cy="-276.44" rx="1.92" ry="1.26" transform="rotate(264.5 -26.54 -276.44)" fill="#777d89" opacity="0.50"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="63.4s" repeatCount="indefinite"/>
+      <ellipse cx="105.70" cy="-247.28" rx="1.76" ry="1.16" transform="rotate(293.1 105.70 -247.28)" fill="#777d89" opacity="0.54"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="54.1s" repeatCount="indefinite"/>
+      <ellipse cx="-259.34" cy="63.62" rx="2.00" ry="1.32" transform="rotate(166.2 -259.34 63.62)" fill="#a9a8a6" opacity="0.55"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="48.5s" repeatCount="indefinite"/>
+      <ellipse cx="186.17" cy="-215.77" rx="1.42" ry="0.94" transform="rotate(310.8 186.17 -215.77)" fill="#a9a8a6" opacity="0.72"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="57.0s" repeatCount="indefinite"/>
+      <ellipse cx="-277.70" cy="-27.02" rx="2.76" ry="1.82" transform="rotate(185.6 -277.70 -27.02)" fill="#c4b39d" opacity="0.50"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="80.9s" repeatCount="indefinite"/>
+      <ellipse cx="-64.25" cy="268.12" rx="2.55" ry="1.68" transform="rotate(103.5 -64.25 268.12)" fill="#a9a8a6" opacity="0.82"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="53.6s" repeatCount="indefinite"/>
+      <ellipse cx="204.51" cy="180.26" rx="2.74" ry="1.81" transform="rotate(41.4 204.51 180.26)" fill="#c4b39d" opacity="0.70"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="60.3s" repeatCount="indefinite"/>
+      <ellipse cx="-166.38" cy="231.65" rx="1.79" ry="1.18" transform="rotate(125.7 -166.38 231.65)" fill="#777d89" opacity="0.78"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="64.3s" repeatCount="indefinite"/>
+      <ellipse cx="-207.54" cy="-176.25" rx="2.15" ry="1.42" transform="rotate(220.3 -207.54 -176.25)" fill="#a9a8a6" opacity="0.80"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="75.5s" repeatCount="indefinite"/>
+      <ellipse cx="163.66" cy="-219.49" rx="2.67" ry="1.76" transform="rotate(306.7 163.66 -219.49)" fill="#c4b39d" opacity="0.73"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="56.7s" repeatCount="indefinite"/>
+      <ellipse cx="6.55" cy="-273.31" rx="1.86" ry="1.23" transform="rotate(271.4 6.55 -273.31)" fill="#777d89" opacity="0.53"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="62.8s" repeatCount="indefinite"/>
+      <ellipse cx="67.86" cy="274.31" rx="1.89" ry="1.25" transform="rotate(76.1 67.86 274.31)" fill="#777d89" opacity="0.57"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="66.2s" repeatCount="indefinite"/>
+      <ellipse cx="155.43" cy="232.20" rx="2.82" ry="1.86" transform="rotate(56.2 155.43 232.20)" fill="#8f735d" opacity="0.62"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="58.7s" repeatCount="indefinite"/>
+      <ellipse cx="217.62" cy="178.77" rx="2.58" ry="1.70" transform="rotate(39.4 217.62 178.77)" fill="#a9a8a6" opacity="0.76"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="66.6s" repeatCount="indefinite"/>
+      <ellipse cx="141.39" cy="235.57" rx="1.97" ry="1.30" transform="rotate(59.0 141.39 235.57)" fill="#777d89" opacity="0.73"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="62.6s" repeatCount="indefinite"/>
+      <ellipse cx="277.29" cy="17.54" rx="2.52" ry="1.66" transform="rotate(3.6 277.29 17.54)" fill="#777d89" opacity="0.67"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="57.0s" repeatCount="indefinite"/>
+      <ellipse cx="-259.16" cy="69.21" rx="2.48" ry="1.64" transform="rotate(165.0 -259.16 69.21)" fill="#8f735d" opacity="0.77"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="58.3s" repeatCount="indefinite"/>
+      <ellipse cx="-249.45" cy="108.27" rx="3.01" ry="1.99" transform="rotate(156.5 -249.45 108.27)" fill="#a9a8a6" opacity="0.73"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="61.4s" repeatCount="indefinite"/>
+      <ellipse cx="-56.47" cy="-263.32" rx="1.21" ry="0.80" transform="rotate(257.9 -56.47 -263.32)" fill="#777d89" opacity="0.71"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="71.3s" repeatCount="indefinite"/>
+      <ellipse cx="180.63" cy="-215.68" rx="2.41" ry="1.59" transform="rotate(309.9 180.63 -215.68)" fill="#c4b39d" opacity="0.83"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="49.1s" repeatCount="indefinite"/>
+      <ellipse cx="106.32" cy="-258.24" rx="1.85" ry="1.22" transform="rotate(292.4 106.32 -258.24)" fill="#a9a8a6" opacity="0.51"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="66.6s" repeatCount="indefinite"/>
+      <ellipse cx="153.49" cy="-221.56" rx="1.79" ry="1.18" transform="rotate(304.7 153.49 -221.56)" fill="#8f735d" opacity="0.72"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="55.5s" repeatCount="indefinite"/>
+      <ellipse cx="263.52" cy="-58.95" rx="2.75" ry="1.82" transform="rotate(347.4 263.52 -58.95)" fill="#8f735d" opacity="0.76"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="54.8s" repeatCount="indefinite"/>
+      <ellipse cx="43.83" cy="-265.57" rx="1.27" ry="0.84" transform="rotate(279.4 43.83 -265.57)" fill="#a9a8a6" opacity="0.50"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="72.2s" repeatCount="indefinite"/>
+      <ellipse cx="176.96" cy="208.72" rx="1.50" ry="0.99" transform="rotate(49.7 176.96 208.72)" fill="#777d89" opacity="0.80"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="72.9s" repeatCount="indefinite"/>
+      <ellipse cx="145.53" cy="-239.11" rx="2.49" ry="1.64" transform="rotate(301.3 145.53 -239.11)" fill="#c4b39d" opacity="0.58"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="65.6s" repeatCount="indefinite"/>
+      <ellipse cx="265.17" cy="53.05" rx="2.69" ry="1.78" transform="rotate(11.3 265.17 53.05)" fill="#8f735d" opacity="0.70"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="77.1s" repeatCount="indefinite"/>
+      <ellipse cx="-246.00" cy="120.32" rx="1.63" ry="1.07" transform="rotate(153.9 -246.00 120.32)" fill="#8f735d" opacity="0.86"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="57.8s" repeatCount="indefinite"/>
+      <ellipse cx="183.61" cy="-207.78" rx="2.18" ry="1.44" transform="rotate(311.5 183.61 -207.78)" fill="#8f735d" opacity="0.81"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="65.5s" repeatCount="indefinite"/>
+      <ellipse cx="-194.10" cy="-192.90" rx="1.50" ry="0.99" transform="rotate(224.8 -194.10 -192.90)" fill="#c4b39d" opacity="0.82"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="57.9s" repeatCount="indefinite"/>
+      <ellipse cx="125.85" cy="-251.53" rx="1.98" ry="1.31" transform="rotate(296.6 125.85 -251.53)" fill="#8f735d" opacity="0.65"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="48.1s" repeatCount="indefinite"/>
+      <ellipse cx="-251.58" cy="135.94" rx="1.25" ry="0.83" transform="rotate(151.6 -251.58 135.94)" fill="#a9a8a6" opacity="0.82"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="51.0s" repeatCount="indefinite"/>
+      <ellipse cx="-84.97" cy="-253.67" rx="2.42" ry="1.60" transform="rotate(251.5 -84.97 -253.67)" fill="#c4b39d" opacity="0.82"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="56.9s" repeatCount="indefinite"/>
+      <ellipse cx="-270.93" cy="62.02" rx="2.59" ry="1.71" transform="rotate(167.1 -270.93 62.02)" fill="#a9a8a6" opacity="0.48"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="54.9s" repeatCount="indefinite"/>
+      <ellipse cx="-282.48" cy="-34.91" rx="3.19" ry="2.10" transform="rotate(187.0 -282.48 -34.91)" fill="#777d89" opacity="0.52"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="57.9s" repeatCount="indefinite"/>
+      <ellipse cx="27.49" cy="284.98" rx="2.83" ry="1.87" transform="rotate(84.5 27.49 284.98)" fill="#8f735d" opacity="0.49"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="57.0s" repeatCount="indefinite"/>
+      <ellipse cx="-240.64" cy="-136.20" rx="1.32" ry="0.87" transform="rotate(209.5 -240.64 -136.20)" fill="#8f735d" opacity="0.71"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="49.3s" repeatCount="indefinite"/>
+      <ellipse cx="249.72" cy="120.81" rx="1.42" ry="0.94" transform="rotate(25.8 249.72 120.81)" fill="#777d89" opacity="0.82"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="76.3s" repeatCount="indefinite"/>
+      <ellipse cx="278.98" cy="-6.76" rx="2.76" ry="1.82" transform="rotate(358.6 278.98 -6.76)" fill="#8f735d" opacity="0.67"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="57.3s" repeatCount="indefinite"/>
+      <ellipse cx="-190.50" cy="-197.02" rx="3.07" ry="2.03" transform="rotate(226.0 -190.50 -197.02)" fill="#777d89" opacity="0.71"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="77.0s" repeatCount="indefinite"/>
+      <ellipse cx="-41.35" cy="-273.76" rx="2.23" ry="1.47" transform="rotate(261.4 -41.35 -273.76)" fill="#777d89" opacity="0.53"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="52.9s" repeatCount="indefinite"/>
+      <ellipse cx="89.60" cy="256.15" rx="1.46" ry="0.96" transform="rotate(70.7 89.60 256.15)" fill="#8f735d" opacity="0.76"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="76.0s" repeatCount="indefinite"/>
+      <ellipse cx="-270.92" cy="61.49" rx="2.57" ry="1.70" transform="rotate(167.2 -270.92 61.49)" fill="#8f735d" opacity="0.76"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="77.5s" repeatCount="indefinite"/>
+      <ellipse cx="-157.60" cy="225.02" rx="3.12" ry="2.06" transform="rotate(125.0 -157.60 225.02)" fill="#777d89" opacity="0.53"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="81.1s" repeatCount="indefinite"/>
+      <ellipse cx="-144.63" cy="234.41" rx="2.46" ry="1.62" transform="rotate(121.7 -144.63 234.41)" fill="#c4b39d" opacity="0.65"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="65.1s" repeatCount="indefinite"/>
+      <ellipse cx="-183.80" cy="-218.46" rx="3.09" ry="2.04" transform="rotate(229.9 -183.80 -218.46)" fill="#a9a8a6" opacity="0.71"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="63.2s" repeatCount="indefinite"/>
+      <ellipse cx="-53.34" cy="-277.01" rx="1.98" ry="1.31" transform="rotate(259.1 -53.34 -277.01)" fill="#8f735d" opacity="0.72"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="61.0s" repeatCount="indefinite"/>
+      <ellipse cx="-175.75" cy="213.81" rx="2.22" ry="1.46" transform="rotate(129.4 -175.75 213.81)" fill="#c4b39d" opacity="0.60"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="53.0s" repeatCount="indefinite"/>
+      <ellipse cx="-272.88" cy="39.95" rx="2.47" ry="1.63" transform="rotate(171.7 -272.88 39.95)" fill="#777d89" opacity="0.64"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="70.2s" repeatCount="indefinite"/>
+      <ellipse cx="239.34" cy="-146.79" rx="3.06" ry="2.02" transform="rotate(328.5 239.34 -146.79)" fill="#777d89" opacity="0.51"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="70.2s" repeatCount="indefinite"/>
+      <ellipse cx="286.19" cy="4.68" rx="1.88" ry="1.24" transform="rotate(0.9 286.19 4.68)" fill="#777d89" opacity="0.87"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="71.7s" repeatCount="indefinite"/>
+      <ellipse cx="-270.21" cy="-42.74" rx="2.38" ry="1.57" transform="rotate(189.0 -270.21 -42.74)" fill="#a9a8a6" opacity="0.65"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="58.1s" repeatCount="indefinite"/>
+      <ellipse cx="220.74" cy="150.90" rx="1.64" ry="1.09" transform="rotate(34.4 220.74 150.90)" fill="#c4b39d" opacity="0.66"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="55.4s" repeatCount="indefinite"/>
+      <ellipse cx="-246.28" cy="125.85" rx="2.23" ry="1.47" transform="rotate(152.9 -246.28 125.85)" fill="#c4b39d" opacity="0.64"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="50.0s" repeatCount="indefinite"/>
+      <ellipse cx="-255.70" cy="-87.00" rx="1.41" ry="0.93" transform="rotate(198.8 -255.70 -87.00)" fill="#c4b39d" opacity="0.50"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="81.6s" repeatCount="indefinite"/>
+      <ellipse cx="109.81" cy="253.39" rx="2.72" ry="1.80" transform="rotate(66.6 109.81 253.39)" fill="#a9a8a6" opacity="0.65"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="76.8s" repeatCount="indefinite"/>
+      <ellipse cx="-276.20" cy="-30.96" rx="3.14" ry="2.07" transform="rotate(186.4 -276.20 -30.96)" fill="#a9a8a6" opacity="0.79"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="77.3s" repeatCount="indefinite"/>
+      <ellipse cx="-280.89" cy="38.79" rx="3.07" ry="2.03" transform="rotate(172.1 -280.89 38.79)" fill="#8f735d" opacity="0.80"/>
+    </g><g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="59.0s" repeatCount="indefinite"/>
+      <ellipse cx="267.02" cy="94.61" rx="2.84" ry="1.87" transform="rotate(19.5 267.02 94.61)" fill="#c4b39d" opacity="0.50"/>
+    </g>
+  </g>
+  <!-- Sun corona and rotating rays -->
+  <circle cx="900" cy="600" r="103" fill="url(#sunCorona)" filter="url(#softGlow)">
+    <animate attributeName="r" values="98;111;98" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".72;1;.72" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(900 600)">
+    <g>
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="52s" repeatCount="indefinite"/>
+      <path d="M0 -59 L-4 -73 L0 -86 L4 -75 Z" fill="#ff9b26" opacity=".78"/><path d="M0 -67 L-4 -84 L0 -103 L4 -80 Z" fill="#ff9b26" opacity=".78"/><path d="M0 -75 L-4 -89 L0 -102 L4 -85 Z" fill="#ff9b26" opacity=".78"/><path d="M0 -83 L-4 -102 L0 -115 L4 -101 Z" fill="#ff9b26" opacity=".78"/>
+    </g>
+    <circle r="56" fill="#ff9d20" opacity=".28" filter="url(#planetGlow)"/>
+    <circle r="49" fill="url(#sunGrad)" stroke="#ffd978" stroke-width="2"/>
+    <g fill="none" stroke="#fff2a8" stroke-linecap="round" opacity=".48">
+      <path d="M-29 -15 Q-8 -33 17 -23" stroke-width="3"/>
+      <path d="M-31 6 Q-2 -4 27 8" stroke-width="2.5"/>
+      <path d="M-15 30 Q5 20 25 27" stroke-width="2"/>
+    </g>
+    <circle r="49" fill="none" stroke="#fff3b4" stroke-width="1" opacity=".45">
+      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- Orbiting planets. Each orbit uses native SVG SMIL animation. -->
+  <g transform="translate(900 600)">
+    <g id="orbit-mercury" transform="rotate(210 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="12s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(105 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="6.0s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="7" fill="url(#mercuryGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><g fill="#555b66" opacity=".48"><circle cx="-2.5" cy="-2" r="2.1"/><circle cx="3.3" cy="2.7" r="1.3"/><circle cx="2.4" cy="-4.1" r="1"/><circle cx="-4" cy="3.2" r=".9"/></g>
+        </g>
+
+      </g>
+    </g><g id="orbit-venus" transform="rotate(290 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="18s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(150 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="9.0s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="11" fill="url(#venusGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><g fill="none" stroke="#fff1cb" stroke-width="2.2" opacity=".38"><path d="M-9 -4 Q-2 -9 8 -5"/><path d="M-10 2 Q0 -2 10 3"/><path d="M-6 7 Q1 4 7 8"/></g>
+        </g>
+
+      </g>
+    </g><g id="orbit-earth" transform="rotate(35 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="24s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(198 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="12.0s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="12" fill="url(#earthGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><g fill="#5bb878" opacity=".95"><path d="M-8 -5 l4 -4 4 1 1 4 -3 2 -1 5 -4 -1 -3 -4z"/><path d="M3 -1 l5 -3 3 3 -2 5 -4 3 -3 -3z"/><path d="M-1 7 l3 2 -1 3 -3 -1z"/></g><g fill="none" stroke="#ffffff" stroke-width="1.4" opacity=".55"><path d="M-9 -7 Q-3 -11 4 -8"/><path d="M-8 5 Q0 9 7 5"/></g>
+        </g>
+
+      </g>
+    </g><g id="orbit-mars" transform="rotate(135 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="31s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(246 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="15.5s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="9" fill="url(#marsGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><path d="M-7 -4 Q-1 -8 4 -5 Q8 -2 5 1 Q1 2 -2 6 Q-8 5 -7 -4Z" fill="#f3a17d" opacity=".45"/><circle cx="3" cy="-4" r="1.6" fill="#793f35" opacity=".45"/>
+        </g>
+
+      </g>
+    </g><g id="orbit-jupiter" transform="rotate(235 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="58s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(325 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="29.0s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="28" fill="url(#jupiterGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><g fill="none" stroke-linecap="round"><path d="M-25 -13 Q0 -18 25 -11" stroke="#f2d1a6" stroke-width="5" opacity=".8"/><path d="M-28 -5 Q0 0 28 -5" stroke="#a96f57" stroke-width="4" opacity=".72"/><path d="M-27 5 Q0 9 27 4" stroke="#f4d2a9" stroke-width="5" opacity=".72"/><path d="M-20 14 Q0 17 20 13" stroke="#9d6b59" stroke-width="3" opacity=".58"/></g><ellipse cx="12" cy="3" rx="6" ry="3.5" fill="#bd5947" opacity=".9"/>
+        </g>
+
+      </g>
+    </g><g id="orbit-saturn" transform="rotate(65 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="76s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(405 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="38.0s" repeatCount="indefinite"/>
+          <ellipse cx="0" cy="0" rx="39" ry="10" transform="rotate(-18)" fill="none" stroke="#b99c6f" stroke-width="5" opacity=".75"/><ellipse cx="0" cy="0" rx="35" ry="8" transform="rotate(-18)" fill="none" stroke="#f0d9a8" stroke-width="2.5" opacity=".9"/><circle cx="0" cy="0" r="23" fill="url(#saturnGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><path d="M-20 -5 Q0 -11 20 -5" fill="none" stroke="#f6e2b5" stroke-width="4" opacity=".48"/><path d="M-20 5 Q0 10 20 5" fill="none" stroke="#a98a60" stroke-width="3" opacity=".4"/>
+        </g>
+
+      </g>
+    </g><g id="orbit-uranus" transform="rotate(315 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="96s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(475 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="48.0s" repeatCount="indefinite"/>
+          <ellipse cx="0" cy="0" rx="28" ry="7" transform="rotate(68)" fill="none" stroke="#b4f0e9" stroke-width="2.3" opacity=".72"/><circle cx="0" cy="0" r="17" fill="url(#uranusGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><path d="M-13 -4 Q0 -7 13 -4" fill="none" stroke="#d8ffff" stroke-width="2" opacity=".38"/>
+        </g>
+
+      </g>
+    </g><g id="orbit-neptune" transform="rotate(155 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="118s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(525 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="59.0s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="16" fill="url(#neptuneGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><path d="M-13 -6 Q0 -12 13 -6" fill="none" stroke="#8eafff" stroke-width="3" opacity=".5"/><ellipse cx="5" cy="3" rx="4.5" ry="2.5" fill="#2748ad" opacity=".7"/><path d="M-12 6 Q0 10 12 5" fill="none" stroke="#a9c4ff" stroke-width="2" opacity=".38"/>
+        </g>
+
+      </g>
+    </g><g id="orbit-pluto" transform="rotate(20 0 0)">
+      <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="145s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(555 0)">
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="72.5s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="5" fill="url(#plutoGrad)" stroke="#ffffff" stroke-opacity=".18" stroke-width=".8"/><path d="M-3 -3 Q2 -6 4 -1 Q3 3 -2 4" fill="none" stroke="#eee0cc" stroke-width="1.2" opacity=".5"/>
+        </g>
+
+      </g>
+    </g>
+  </g>
+
+  <!-- Tiny Moon: travels with Earth and also orbits around Earth. -->
+  <g transform="translate(900 600)">
+    <g>
+      <g transform="rotate(35 0 0)">
+        <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="24s" additive="sum" repeatCount="indefinite"/>
+      <g transform="translate(198 0)">
+        <circle cx="0" cy="0" r="22" fill="none" stroke="#9eb8e8" stroke-opacity=".22" stroke-width=".8" stroke-dasharray="2 4"/>
+        <g>
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 0 0" to="360 0 0" dur="3.2s" repeatCount="indefinite"/>
+          <circle cx="18" cy="-13" r="3.4" fill="#d9deea" stroke="#ffffff" stroke-opacity=".5" stroke-width=".6"/>
+          <circle cx="17" cy="-14" r=".8" fill="#8d96a8" opacity=".7"/>
+        </g>
+      </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Footer legend -->
+  </svg>
