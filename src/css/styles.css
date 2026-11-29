@@ -816,3 +816,67 @@ span {
 
     animation: girarSol 45s linear infinite;
 }
+
+/* MOLDURA DA FOTO NA SEÇÃO SOBRE */
+.sobre-foto-wrapper {
+    margin-top: 2.5rem;
+    background: var(--bg-superficie);
+    border: 1px solid var(--borda-sutil);
+    border-radius: 8px;
+    padding: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.sobre-foto-wrapper:hover {
+    border-color: var(--ouro-solar);
+}
+
+.foto-topo {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--fonte-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--texto-secundario);
+    margin-bottom: 0.85rem;
+}
+
+.sobre-foto-frame {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: var(--bg-cosmos);
+}
+
+/* Degradê sutil na base para integrar a foto ao tema escuro */
+.sobre-foto-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(5, 6, 10, 0.55) 0%, transparent 45%);
+    pointer-events: none;
+}
+
+.sobre-foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Mantém o enquadramento focado na parte superior/rosto */
+    object-position: center 25%;
+    display: block;
+    filter: contrast(1.04) brightness(0.92);
+    transition: transform 0.5s ease, filter 0.4s ease;
+}
+
+.sobre-foto-wrapper:hover .sobre-foto {
+    transform: scale(1.02);
+    filter: contrast(1.05) brightness(1);
+}
+
+@media (max-width: 768px) {
+    .sobre-foto-frame {
+        height: 240px;
+    }
+}
