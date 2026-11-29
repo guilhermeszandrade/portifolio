@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio</title>
+    <link rel="stylesheet" href="/nav/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Dev <span>Saber</span></h1>
+        <nav>
+            <ul class="navegacao-primaria">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#resumo">Resumo</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INÍCIO (HERO) -->
+        <section id="inicio" class="hero">
+            <div class="hero-texto">
+                <p class="destaque">Olá, eu sou</p>
+                <h2>Desenvolvedor Full Stack & Hardware</h2>
+                <p>Construindo soluções eficientes do código ao silício. Foco em lógica sólida, back-end e interfaces
+                    responsivas.</p>
+                <div class="hero-botoes">
+                    <a href="#projetos" class="btn-primario">Ver Projetos</a>
+                    <a href="#contato" class="btn-secundario">Entrar em Contato</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section id="projetos" class="secao">
+            <h2 class="titulo-secao">Meus <span>Projetos</span></h2>
+            <div class="grid-projetos">
+                <article class="card-projeto">
+                    <h3>Reali</h3>
+                    <p>Plataforma de gestão alimentar que usa visão computacional e análise de dados para apoiar o
+                        planejamento de refeições nas escolas e reduzir desperdícios..</p>
+                    <div class="tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                    </div>
+                    <div class="links-projeto">
+                        <a href="#https://github.com/guilhermeszandrade/music-player" target="_blank">Código
+                            (GitHub)</a>
+                        <a href="#https://guilhermeszandrade.github.io/music-player/" target="_blank">Demo ao vivo</a>
+                    </div>
+                </article>
+
+                <article class="card-projeto">
+                    <h3>Player de Áudio Web</h3>
+                    <p>Interface customizada de reprodução de mídia com controle de volume e alternância de estado via
+                        DOM.</p>
+                    <div class="tags">
+                        <span>HTML5</span><span>CSS3</span><span>JS DOM</span>
+                    </div>
+                    <div class="links-projeto">
+                        <a href="#" target="_blank">Código (GitHub)</a>
+                        <a href="#" target="_blank">Demo ao vivo</a>
+                    </div>
+                </article>
+
+                <article class="card-projeto">
+                    <h3>Sistema de Semáforo Inteligente</h3>
+                    <p>Protótipo desenvolvido em equipe integrando lógica de controle, sensores e análise de fluxo.</p>
+                    <div class="tags">
+                        <span>Python</span><span>MySQL</span><span>Hardware</span>
+                    </div>
+                    <div class="links-projeto">
+                        <a href="#" target="_blank">Código (GitHub)</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="secao secao-alternativa">
+            <h2 class="titulo-secao">Sobre <span>Mim</span></h2>
+            <div class="sobre-conteudo">
+                <p>Sou estudante de tecnologia com foco em desenvolvimento Back-End e arquitetura de computadores. Gosto
+                    de entender como os sistemas funcionam por baixo dos panos — desde a estruturação de bancos de dados
+                    até a integração com componentes físicos.</p>
+            </div>
+        </section>
+
+        <!-- STACK -->
+        <section id="stack" class="secao">
+            <h2 class="titulo-secao">Minha <span>Stack</span></h2>
+            <div class="grid-stack">
+                <div class="card-stack">
+                    <h3>Front-End</h3>
+                    <ul>
+                        <li>HTML5 Semântico</li>
+                        <li>CSS3 (Flexbox & Grid)</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React (Básico)</li>
+                    </ul>
+                </div>
+                <div class="card-stack">
+                    <h3>Back-End & Dados</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>SQL / MySQL</li>
+                        <li>Lógica de Programação</li>
+                        <li>Git & GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUMO (FORMAÇÃO / EXPERIÊNCIA) -->
+        <section id="resumo" class="secao secao-alternativa">
+            <h2 class="titulo-secao">Resumo & <span>Formação</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="ano">2026</span>
+                    <h3>Formação Profissionalizante em Tecnologia</h3>
+                    <p>Desenvolvimento de projetos práticos em equipe, metodologias ágeis e fundamentos de engenharia de
+                        software.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="ano">2026</span>
+                    <h3>Ensino Médio & Preparação Vestibular</h3>
+                    <p>Foco em exatas e preparação para Engenharia da Computação / Análise e Desenvolvimento de
+                        Sistemas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="secao">
+            <h2 class="titulo-secao">Vamos <span>Conversar?</span></h2>
+            <form id="form-contato" class="form-contato">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <textarea id="mensagem" rows="5" placeholder="Sua mensagem..." required></textarea>
+                <button type="submit" class="btn-primario">Enviar Mensagem</button>
+                <p id="feedback-form" class="feedback"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dev Saber. Todos os direitos reservados.</p>
+    </footer>
+
+
+
+    <script src="/nav/js/script.js"></script>
+</body>
+
+</html>
