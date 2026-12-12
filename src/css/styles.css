@@ -844,7 +844,7 @@ span {
 .sobre-foto-frame {
     position: relative;
     width: 100%;
-    height: 320px;
+    height: 550px;
     border-radius: 6px;
     overflow: hidden;
     background-color: var(--bg-cosmos);
